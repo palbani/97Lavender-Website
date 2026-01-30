@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>97LAVENDER</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #fff;
+            color: #000;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        /* Header */
+        header {
+            padding: 30px 20px 20px;
+            text-align: center;
+            border-bottom: 1px solid #eee;
+        }
+
+        .logo {
+            font-family: Arial Black, Arial, sans-serif;
+            font-size: 28px;
+            font-weight: 900;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        /* Navigation */
+        nav {
+            padding: 15px 20px;
+            border-bottom: 1px solid #eee;
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: opacity 0.2s;
+        }
+
+        nav a:hover {
+            opacity: 0.5;
+        }
+
+        /* Products Grid */
+        .products {
+            flex: 1;
+            padding: 30px 20px;
+            max-width: 1400px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .product {
+            position: relative;
+        }
+
+        .product-image {
+            aspect-ratio: 1;
+            background: #f5f5f5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .product-image:hover {
+            opacity: 0.9;
+        }
+
+        .product-placeholder {
+            font-family: Arial Black, Arial, sans-serif;
+            font-size: 48px;
+            color: #ddd;
+        }
+
+        .product-badge {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            font-size: 10px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .product-badge.sold-out {
+            color: #999;
+        }
+
+        /* Footer */
+        footer {
+            padding: 30px 20px;
+            border-top: 1px solid #eee;
+            margin-top: auto;
+        }
+
+        .footer-nav {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+
+        .footer-nav a {
+            font-size: 11px;
+            text-transform: lowercase;
+            transition: opacity 0.2s;
+        }
+
+        .footer-nav a:hover {
+            opacity: 0.5;
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .cart-link {
+            font-size: 11px;
+        }
+
+        .copyright {
+            font-size: 10px;
+            color: #999;
+        }
+
+        @media (max-width: 600px) {
+            .logo {
+                font-size: 22px;
+            }
+
+            nav ul {
+                gap: 20px;
+            }
+
+            nav a {
+                font-size: 10px;
+            }
+
+            .products-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px;
+            }
+
+            .product-placeholder {
+                font-size: 32px;
+            }
+
+            .footer-nav {
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <a href="https://97lavender.com" class="logo">97LAVENDER</a>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="/pages/home">Home</a></li>
+            <li><a href="/collections/all">Store</a></li>
+            <li><a href="/pages/lookbook">Lookbook</a></li>
+            <li><a href="/pages/stockists">Stockists</a></li>
+            <li><a href="/pages/terms">Terms</a></li>
+            <li><a href="/pages/contact">Contact</a></li>
+            <li><a href="https://instagram.com/97lavender" target="_blank">Follow</a></li>
+        </ul>
+    </nav>
+
+    <!-- Products -->
+    <main class="products">
+        <div class="products-grid">
+            <div class="product">
+                <a href="/products/logo-hoodie">
+                    <div class="product-image">
+                        <span class="product-placeholder">97</span>
+                    </div>
+                </a>
+                <span class="product-badge">NEW</span>
+            </div>
+
+            <div class="product">
+                <a href="/products/core-tee">
+                    <div class="product-image">
+                        <span class="product-placeholder">97</span>
+                    </div>
+                </a>
+                <span class="product-badge">NEW</span>
+            </div>
+
+            <div class="product">
+                <a href="/products/logo-cap">
+                    <div class="product-image">
+                        <span class="product-placeholder">97</span>
+                    </div>
+                </a>
+                <span class="product-badge sold-out">SOLD OUT</span>
+            </div>
+
+            <div class="product">
+                <a href="/products/logo-socks">
+                    <div class="product-image">
+                        <span class="product-placeholder">97</span>
+                    </div>
+                </a>
+                <span class="product-badge">NEW</span>
+            </div>
+
+            <div class="product">
+                <a href="/products/cargo-pants">
+                    <div class="product-image">
+                        <span class="product-placeholder">97</span>
+                    </div>
+                </a>
+                <span class="product-badge">NEW</span>
+            </div>
+
+            <div class="product">
+                <a href="/products/cropped-hoodie">
+                    <div class="product-image">
+                        <span class="product-placeholder">97</span>
+                    </div>
+                </a>
+                <span class="product-badge">NEW</span>
+            </div>
+
+            <div class="product">
+                <a href="/products/graphic-tee">
+                    <div class="product-image">
+                        <span class="product-placeholder">97</span>
+                    </div>
+                </a>
+            </div>
+
+            <div class="product">
+                <a href="/products/beanie">
+                    <div class="product-image">
+                        <span class="product-placeholder">97</span>
+                    </div>
+                </a>
+            </div>
+
+            <div class="product">
+                <a href="/products/long-sleeve">
+                    <div class="product-image">
+                        <span class="product-placeholder">97</span>
+                    </div>
+                </a>
+            </div>
+
+            <div class="product">
+                <a href="/products/shorts">
+                    <div class="product-image">
+                        <span class="product-placeholder">97</span>
+                    </div>
+                </a>
+                <span class="product-badge sold-out">SOLD OUT</span>
+            </div>
+
+            <div class="product">
+                <a href="/products/zip-hoodie">
+                    <div class="product-image">
+                        <span class="product-placeholder">97</span>
+                    </div>
+                </a>
+            </div>
+
+            <div class="product">
+                <a href="/products/tote-bag">
+                    <div class="product-image">
+                        <span class="product-placeholder">97</span>
+                    </div>
+                </a>
+                <span class="product-badge">NEW</span>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-nav">
+            <a href="https://97lavender.com">home</a>
+            <a href="/collections/all">shop</a>
+            <a href="/pages/lookbook">lookbook</a>
+            <a href="/pages/stockists">stockists</a>
+            <a href="/pages/terms">terms</a>
+            <a href="https://instagram.com/97lavender" target="_blank">follow</a>
+            <a href="/pages/contact">contact</a>
+        </div>
+        <div class="footer-bottom">
+            <a href="/cart" class="cart-link">Cart (0 items $0)</a>
+            <span class="copyright">© 2025 97LAVENDER</span>
+        </div>
+    </footer>
+</body>
+</html>
